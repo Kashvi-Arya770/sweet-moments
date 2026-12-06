@@ -1,0 +1,328 @@
+<!--tells the browser that this is an HTML-5 document-->
+<!DOCTYPE html>
+<!--Starts the HTML document-->
+<html lang="en">
+<!--Contains info about the webpage -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Sets the browser tab title -->
+    <title>Sweet Moments | Custom Cakes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<!-- contains the visible website content-->
+<body>
+    <!--Header Section-->
+    <header class="site-header">
+     <!--main heading-->
+     <h1 class="logo">Sweet Moments</h1>
+
+     <nav>
+        <a href="#home">Home</a>
+        <a href="#specialities">Our Cakes</a>
+        <a href="#about">Our Story</a>
+        <a href="#contact">Contact</a>
+     </nav>
+
+    </header>
+
+    <!--Main content -->
+    <main>
+    <!--Hero section-->
+    <section class="hero" id="home">
+
+    <video class="hero-video" autoplay muted loop playsinline>
+        <source src="images\cake.mp4" type="video/mp4">
+    </video>
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+        <p class="tagline">MADE WITH LOVE</p>
+
+        <h2>Every Celebration Deserves a Special Cake.</h2>
+
+        <p>
+            Beautiful handcrafted cakes made with love,
+            creativity and the finest ingredients.
+            Make every occasion unforgettable.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#specialities" class="hero-button">Explore Our Cakes</a>
+            <a href="#contact" class="secondary-button">Order Your Cake</a>
+        </div>
+    </div>
+
+</section>
+
+<section class="specialities" id="specialities">
+
+    <h2>Our Signature Cakes</h2>
+
+    <p>Made specially for your happiest moments.</p>
+
+    <div class="cake-container">
+
+        <div class="cake-card">
+            <img src="images/birthday.jpg" alt="Birthday cake">
+            <h3>Birthday Cakes</h3>
+            <p>Make every birthday unforgettable.</p>
+        </div>
+
+        <div class="cake-card">
+            <img src="images/anniversary.jpg" alt="Anniversary cake">
+            <h3>Anniversary Cakes</h3>
+            <p>Celebrate love with something sweet.</p>
+        </div>
+
+        <div class="cake-card">
+            <img src="images/wedding.jpg" alt="Wedding cake">
+            <h3>Wedding Cakes</h3>
+            <p>A beautiful centrepiece for your day.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- HOW TO ORDER SECTION -->
+
+<section class="how-to-order" id="how-to-order">
+
+    <p class="tagline">SIMPLE & SWEET</p>
+
+    <h2>How to Order Your Cake</h2>
+
+    <p class="order-intro">
+        Your dream cake is just three simple steps away.
+    </p>
+
+    <div class="order-container">
+
+        <div class="order-card">
+            <div class="order-number">01</div>
+            <h3>Choose Your Cake</h3>
+            <p>
+                Explore our cake collection and
+                choose the design you love.
+            </p>
+        </div>
+
+        <div class="order-card">
+            <div class="order-number">02</div>
+            <h3>Share Your Ideas</h3>
+            <p>
+                Tell us your occasion, flavour,
+                design and preferred date.
+            </p>
+        </div>
+
+        <div class="order-card">
+            <div class="order-number">03</div>
+            <h3>Confirm Your Order</h3>
+            <p>
+                Discuss the details with us
+                and confirm your custom cake.
+            </p>
+        </div>
+
+    </div>
+
+    <a href="#contact" class="order-button">
+        Start Your Order
+    </a>
+
+</section>
+
+<section class="gallery" id="gallery">
+
+    <p class="tagline">A LITTLE INSPIRATION</p>
+
+    <h2>Our Cake Gallery</h2>
+
+    <p class="gallery-intro">
+        A collection of sweet creations made for special moments.
+    </p>
+
+    <div class="gallery-container">
+
+        <div class="gallery-item">
+            <img src="images/cake.jpg" alt="Beautiful custom cake">
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/birthday.jpg" alt="Birthday cake">
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/anniversary.jpg" alt="Anniversary cake">
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/wedding.jpg" alt="Wedding cake">
+        </div>
+
+    </div>
+
+</section>
+
+<!-- About section -->
+
+
+<section class="about" id="about">
+
+    <div class="about-image">
+        <img src="images/cake.jpg" alt="Beautiful handcrafted cake">
+    </div>
+
+    <div class="about-content">
+
+        <p class="tagline">OUR STORY</p>
+
+        <h2>Made With Love, Baked With Care</h2>
+
+        <p>
+            At Sweet Moments, we believe every
+            celebration deserves something special.
+            Our custom cakes are thoughtfully
+            created to bring sweetness and joy
+            to your memorable occasions.
+        </p>
+
+        <a href="#contact" class="about-button">
+            Get In Touch
+        </a>
+
+    </div>
+
+</section>
+
+<!-- Contact section -->
+
+<section class="contact" id="contact">
+
+    <div class="contact-heading">
+        <p class="tagline">GET IN TOUCH</p>
+        <h2>Let's Make Something Sweet!</h2>
+        <p>Tell us about your special occasion. We'd love to hear from you.</p>
+    </div>
+
+    <form class="contact-form">
+
+        <div class="form-group">
+            <label for="customer-name">Your Name</label>
+            <input
+                type="text"
+                id="customer-name"
+                placeholder="Enter your name"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="customer-email">Email Address</label>
+            <input
+                type="email"
+                id="customer-email"
+                placeholder="Enter your email"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="cake-type">What cake are you looking for?</label>
+            <select id="cake-type" required>
+                <option value="">Choose a cake</option>
+                <option>Birthday Cake</option>
+                <option>Anniversary Cake</option>
+                <option>Wedding Cake</option>
+                <option>Custom Cake</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea
+                id="message"
+                rows="5"
+                placeholder="Tell us about your requirements..."
+                required
+            ></textarea>
+        </div>
+
+        <button type="submit" class="submit-button">
+            Send Enquiry
+        </button>
+
+    </form>
+
+</section>
+
+
+<!-- Website footer -->
+
+
+<footer class="site-footer">
+
+    <div class="footer-container">
+
+        <div class="footer-brand">
+            <h2>Sweet Moments</h2>
+            <p>Making your celebrations sweeter, one cake at a time.</p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="#home">Home</a>
+            <a href="#specialities">Our Cakes</a>
+            <a href="#about">Our Story</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Get In Touch</h3>
+            <p>Email: hello@sweetmoments.com</p>
+            <p>Custom cakes for your special occasions.</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Sweet Moments. All rights reserved.</p>
+    </div>
+
+</footer>
+
+
+    </main>
+    
+    <!-- WhatsApp Floating Button -->
+
+
+<a
+    href="https://wa.me/91XXXXXXXXXX"
+    class="whatsapp-button"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat with us on WhatsApp"
+>
+    <svg viewBox="0 0 32 32" width="30" height="30"
+         xmlns="http://www.w3.org/2000/svg"
+         fill="currentColor">
+        <path d="M16 .5C7.45.5.5 7.45.5 16c0 2.73.72 5.4 2.08 7.75L.5 31.5l7.94-2.08A15.4 15.4 0 0 0 16 31.5c8.55 0 15.5-6.95 15.5-15.5S24.55.5 16 .5zm0 28.2c-2.4 0-4.75-.65-6.8-1.88l-.49-.29-4.72 1.24 1.26-4.6-.32-.5A12.7 12.7 0 1 1 16 28.7zm7-9.52c-.38-.19-2.22-1.1-2.56-1.23-.34-.13-.59-.19-.84.19-.25.38-.96 1.23-1.18 1.48-.22.25-.44.28-.81.09-.38-.19-1.59-.59-3.03-1.88-1.12-1-1.88-2.23-2.1-2.6-.22-.38-.02-.58.17-.77.17-.17.38-.44.56-.66.19-.22.25-.38.38-.63.12-.25.06-.47-.03-.66-.09-.19-.84-2.03-1.15-2.78-.3-.73-.61-.63-.84-.64h-.72c-.25 0-.66.09-1 .47-.34.38-1.31 1.28-1.31 3.13s1.34 3.63 1.53 3.88c.19.25 2.64 4.03 6.4 5.65.9.39 1.6.62 2.14.79.9.29 1.72.25 2.37.15.72-.11 2.22-.91 2.53-1.78.31-.88.31-1.63.22-1.78-.09-.16-.34-.25-.72-.44z"/>
+    </svg>
+</a>
+
+<a href="#home" class="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="22" height="22"
+         fill="none" stroke="currentColor"
+         stroke-width="2.5" stroke-linecap="round"
+         stroke-linejoin="round">
+        <path d="M18 15l-6-6-6 6"/>
+    </svg>
+</a>
+
+</body>
+</html>
